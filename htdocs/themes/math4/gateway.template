@@ -42,7 +42,8 @@
 <!--#if exists="math4-overrides.css"-->
 <link rel="stylesheet" type="text/css" href="<!--#url type="webwork" name="theme"-->/math4-overrides.css"/>
 <!--#endif-->
-<script src="https://polyfill.io/v3/polyfill.min.js?features=es6" defer></script>
+<!-- <script src="https://polyfill.io/v3/polyfill.min.js?features=es6" defer></script> -->
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6" defer></script>
 <script type="text/javascript" src="<!--#url type="webwork" name="htdocs"-->/js/apps/MathJaxConfig/mathjax-config.js" defer></script>
 <script type="text/javascript" src="<!--#url type="webwork" name="MathJax"-->" id="MathJax-script" defer></script>
 <script type="text/javascript" src="<!--#url type="webwork" name="htdocs"-->/node_modules/jquery/dist/jquery.min.js"></script>
